@@ -64,5 +64,126 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Nori is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://nori.software/
+Nori provides a cloud‑based ERP platform tailored for point‑of‑sale and route sales operations. It offers modules for sales, inventory, purchasing, logistics, production, quality, finance, accounting, payroll, and human resources, plus AI‑assisted assistants and integrations with SAP Business One, NetSuite, Shopify and more. The system supports electronic invoicing, multi‑currency, and real‑time reporting, enabling businesses to manage storefronts, mobile sales routes, and back‑office processes from a unified interface.
+
+**Areas:** ERP · Point-of-Sale · Inventory · Finance · Integration
+
+## Nori on APIs.io
+
+Everything profiled for Nori is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/nori-software/](https://apis.io/providers/nori-software/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Nori API](https://apis.io/apis/nori-software/nori-api/) — REST API for Nori ERP platform, covering sales, inventory, route sales, finance, and more.
+- [Nori API](https://apis.io/apis/nori-software/nori-software-api/) — Nori API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-29); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [GetApiV1CrmDealsDealidResponse](https://apis.io/schemas/nori-software/nori-software-get-api-v1-crm-deals-dealid-response/)
+- [GetApiV1DocumentsDocumentidCfdiResponse](https://apis.io/schemas/nori-software/nori-software-get-api-v1-documents-documentid-cfdi-response/)
+- [GetApiV1DocumentsDocumentidPdfResponse](https://apis.io/schemas/nori-software/nori-software-get-api-v1-documents-documentid-pdf-response/)
+- [GetApiV1DocumentsDocumentidXmlResponse](https://apis.io/schemas/nori-software/nori-software-get-api-v1-documents-documentid-xml-response/)
+- [GetApiV1PaymentsPaymentidCfdiResponse](https://apis.io/schemas/nori-software/nori-software-get-api-v1-payments-paymentid-cfdi-response/)
+- [PostApiV1CrmDealsResponse](https://apis.io/schemas/nori-software/nori-software-post-api-v1-crm-deals-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Nori Software Context](https://apis.io/jsonld/nori-software/nori-software-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Nori API Rules](https://apis.io/rules/nori-software/nori-software-rules/)
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Nori Domain Security](https://apis.io/security/nori-software/nori-software-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Nori Plans Pricing](https://apis.io/plans/nori-software/nori-software-plans-pricing/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://nori.software/)
+- [Getting started](https://nori.software/en/help/topics/getting-started)
+- [API reference](https://nori.software/en/developers/reference)
+- [Pricing](https://nori.software/en/pricing)
+- [Support](https://nori.software/en/help)
+- [Blog](https://nori.software/blog)
+- [Privacy policy](https://nori.software/privacidad)
+
+## API Evangelist rating
+
+**Kin Score 45.3** — developing · rubric 0.30.0 · scored 2026-12-29
+
+| Facet | Score |
+|---|---|
+| Discoverability | 73.2 |
+| Contract quality | 53.5 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 35.7 |
+| Access clarity | 40.0 |
+
+**Agent readiness 34.8** — agent-ready
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | derived (partial credit) |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | na |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 14.7** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/nori-software/](https://apis.io/providers/nori-software/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Nori: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/nori-software/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
